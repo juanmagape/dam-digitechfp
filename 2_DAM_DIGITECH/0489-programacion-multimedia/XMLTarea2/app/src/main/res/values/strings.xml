@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tarea4</string>
+
+    <string name="titulo">Configuración de usuario</string>
+    <string name="seccion_usuario">Información del usuario</string>
+    <string name="seccion_pais">País</string>
+    <string name="seccion_experiencia">Nivel de experiencia</string>
+    <string name="seccion_preferencias">Preferencias</string>
+
+    <!-- Campos de texto -->
+    <string name="hint_nombre">Nombre</string>
+    <string name="hint_correo">Correo electrónico</string>
+
+    <string name="principiante">Principiante</string>
+    <string name="intermedio">Intermedio</string>
+    <string name="avanzado">Avanzado</string>
+
+    <string name="notificaciones">Recibir notificaciones</string>
+    <string name="promociones">Recibir promociones</string>
+
+    <string name="guardar">Guardar configuración</string>
+
+    <string-array name="paises">
+        <item>España</item>
+        <item>Francia</item>
+        <item>Italia</item>
+        <item>Portugal</item>
+        <item>Alemania</item>
+        <item>México</item>
+        <item>Argentina</item>
+        <item>Colombia</item>
+    </string-array>
+</resources>

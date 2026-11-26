@@ -6,19 +6,30 @@ public class Libro {
     private String isbn;
     private Integer anio;
     private boolean disponible;
+    private Integer autorId;
 
-    // Constructor para cuando leemos de BD (id conocido)
-    public Libro(Integer id, String titulo, String isbn, Integer anio, boolean disponible) {
+    // Constructor completo (con autorId)
+    public Libro(Integer id, String titulo, String isbn, Integer anio, boolean disponible, Integer autorId) {
         this.id = id;
         this.titulo = titulo;
         this.isbn = isbn;
         this.anio = anio;
         this.disponible = disponible;
+        this.autorId = autorId;
     }
 
-    // Constructor para crear un libro nuevo (el id se generará en BD)
+    // Constructor nuevo libro con autorId
+    public Libro(String titulo, String isbn, Integer anio, boolean disponible, Integer autorId) {
+        this(null, titulo, isbn, anio, disponible, autorId);
+    }
+
+    // Constructores de la Práctica 2 (conservados por compatibilidad)
+    public Libro(Integer id, String titulo, String isbn, Integer anio, boolean disponible) {
+        this(id, titulo, isbn, anio, disponible, null);
+    }
+
     public Libro(String titulo, String isbn, Integer anio, boolean disponible) {
-        this(null, titulo, isbn, anio, disponible);
+        this(null, titulo, isbn, anio, disponible, null);
     }
 
     public Integer getId() { return id; }
@@ -36,6 +47,9 @@ public class Libro {
     public boolean isDisponible() { return disponible; }
     public void setDisponible(boolean disponible) { this.disponible = disponible; }
 
+    public Integer getAutorId() { return autorId; }
+    public void setAutorId(Integer autorId) { this.autorId = autorId; }
+
     @Override
     public String toString() {
         return "Libro{" +
@@ -44,6 +58,7 @@ public class Libro {
                 ", isbn='" + isbn + '\'' +
                 ", anio=" + anio +
                 ", disponible=" + disponible +
+                ", autorId=" + autorId +
                 '}';
     }
 }
