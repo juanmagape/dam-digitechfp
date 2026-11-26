@@ -29,10 +29,10 @@ public class TxLibroService {
                 if (!ok) throw new IllegalStateException("No se pudo actualizar id=" + idLibro);
 
                 // 5) Forzar fallo
-                // throw new RuntimeException("Fallo forzado para demostrar rollback");
+                throw new RuntimeException("Fallo forzado para demostrar rollback");
 
                 // 6) commit (no llegamos aquí)
-                con.commit();
+                // con.commit();
             } catch (Exception e) {
                 // 7) rollback si algo falla
                 con.rollback();
